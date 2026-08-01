@@ -1,0 +1,16 @@
+# Archivos generados por SDCC
+*.hex
+*.ihx
+*.rel
+*.lst
+*.sym
+*.asm
+*.mem
+*.lk
+*.map
+*.rst
+*.bin
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

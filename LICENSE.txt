@@ -1,0 +1,32 @@
+Este es software libre y sin copyright. Está dedicado al dominio público
+bajo los términos de "The Unlicense" (La Sin Licencia).
+=======================================================================
+THE UNLICENSE (La Sin Licencia)
+Versión en español - Dominio Público
+Esto es software libre. No tiene copyright, ni patentes, ni restricciones
+de ningún tipo.
+Cualquier persona puede copiar, modificar, publicar, usar, compilar,
+vender o distribuir este software, ya sea en forma original o modificada,
+para cualquier propósito, comercial o no comercial, y por cualquier medio,
+sin ninguna condición ni restricción.
+=======================================================================
+En español llano:
+Este código es TUYO. Haz con él lo que quieras:
+  ✅ Úsalo en proyectos personales
+  ✅ Úsalo en proyectos comerciales
+  ✅ Modifícalo como necesites
+  ✅ Distribúyelo a quien quieras
+  ✅ Véndelo si te parece
+  ✅ No necesitas dar crédito (aunque se agradece)
+  ✅ No necesitas pedir permiso
+No hay garantías. El software se proporciona "tal cual", sin ninguna
+garantía de ningún tipo, expresa o implícita. Los autores no serán
+responsables de ningún daño o perjuicio derivado del uso del software.
+=======================================================================
+Para más información, visita: https://unlicense.org/
+Si quieres dar crédito a los autores originales (opcional):
+  Autor original: usuario1
+  Repositorio: https://github.com/TU_USUARIO/13LCD
+
+  Año: 2026
+=======================================================================
